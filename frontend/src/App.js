@@ -558,7 +558,7 @@ function PatientsManager({ patients, fetchPatients, searchTerm, setSearchTerm })
                         <SelectTrigger data-testid="patient-gender-select">
                           <SelectValue placeholder="Select gender" />
                         </SelectTrigger>
-                        <SelectContent>
+                        <SelectContent position="popper" sideOffset={4}>
                           <SelectItem value="Male">Male</SelectItem>
                           <SelectItem value="Female">Female</SelectItem>
                           <SelectItem value="Other">Other</SelectItem>
